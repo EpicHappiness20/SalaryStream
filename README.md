@@ -1,0 +1,3 @@
+This micro-project proposes a Python-based salary calculation tool designed to automate and streamline payroll processing. The user-friendly program accurately computes essential financial components, including regular pay, overtime, gross salary, tax deductions, and the final net salary. By replacing manual computations, it minimizes errors and boosts administrative efficiency.
+
+Academically, this project serves as a highly practical learning exercise. It enables students to apply foundational Python programming concepts—such as input/output operations, conditional statements, arithmetic logic, and modular functions—to solve a real-world business problem, effectively bridging the gap between theoretical computer science and practical software engineering.
